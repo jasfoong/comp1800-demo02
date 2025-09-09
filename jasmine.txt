@@ -1,1 +1,2 @@
-"hello from jasmine" 
+hello from jasmine 
+goodbye from jasmine 
